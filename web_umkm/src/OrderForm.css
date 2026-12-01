@@ -1,0 +1,90 @@
+.order {
+  padding: 64px 24px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  color: #e5e7eb;
+}
+.order h2 { margin: 0 0 8px; font-size: 28px; }
+.order-sub { margin: 0 0 32px; color: #94a3b8; }
+
+.order-packages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.order-pkg {
+  text-align: left;
+  background: #111827;
+  color: #e5e7eb;
+  border: 2px solid #1f2a3d;
+  border-radius: 14px;
+  padding: 20px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font: inherit;
+  transition: border-color 0.15s, transform 0.15s;
+}
+.order-pkg:hover { transform: translateY(-2px); }
+.order-pkg.on { border-color: #14b8a6; background: #0f2a2e; }
+.order-pkg strong { font-size: 20px; }
+.order-pkg .price { color: #2dd4bf; font-size: 22px; font-weight: 700; }
+.order-pkg small { color: #94a3b8; }
+.order-pkg ul { margin: 8px 0 0; padding-left: 18px; color: #cbd5e1; font-size: 14px; }
+
+.order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+  max-width: 560px;
+  margin: 0 auto;
+}
+.order-chosen { margin: 0; color: #94a3b8; font-size: 14px; }
+.order-chosen b { color: #2dd4bf; }
+.order-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 560px) { .order-row { grid-template-columns: 1fr; } }
+
+.order-form input,
+.order-form textarea {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #e5e7eb;
+  font: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+.order-form input:focus,
+.order-form textarea:focus { outline: 2px solid #14b8a6; border-color: transparent; }
+
+.order-form button[type="submit"],
+.order-done button {
+  padding: 13px 20px;
+  border: 0;
+  border-radius: 10px;
+  background: #14b8a6;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+}
+.order-form button:disabled { opacity: 0.6; cursor: default; }
+.order-error { color: #f87171; margin: 0; font-size: 14px; }
+
+.order-done {
+  background: #0f2a2e;
+  border: 1px solid #14b8a6;
+  border-radius: 14px;
+  padding: 28px;
+  max-width: 520px;
+  margin: 0 auto;
+}
+.order-done h3 { margin: 0 0 8px; }
+.order-done p { color: #cbd5e1; }
+
+.order-chosen a { color: #2dd4bf; }

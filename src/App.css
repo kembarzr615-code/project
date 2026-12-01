@@ -1,0 +1,27 @@
+:root { --brand:#0f766e; --ink:#1f2937; --bg:#fff; --alt:#f3f7f6; --line:#e2e8f0; }
+@media (prefers-color-scheme: dark) { :root { --ink:#e5e7eb; --bg:#111827; --alt:#1a2433; --line:#2d3a4d; } }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+a { color:inherit; text-decoration:none; }
+.nav { display:flex; justify-content:space-between; align-items:center; padding:16px 6vw; position:sticky; top:0; background:var(--bg); border-bottom:1px solid var(--line); z-index:5; }
+.nav nav a { margin-left:20px; }
+.hero { text-align:center; padding:96px 6vw; background:linear-gradient(135deg,#0f766e,#14b8a6); color:#fff; }
+.hero h1 { font-size:clamp(28px,5vw,48px); margin:0 0 12px; }
+.hero p { font-size:18px; opacity:.95; }
+.actions { display:flex; gap:12px; justify-content:center; margin-top:28px; flex-wrap:wrap; }
+.btn { display:inline-block; background:var(--brand); color:#fff; border:0; padding:12px 22px; border-radius:8px; font-size:16px; cursor:pointer; }
+.btn:disabled { opacity:.6; cursor:wait; }
+.hero .btn { background:#fff; color:var(--brand); }
+.hero .btn.ghost { background:transparent; color:#fff; border:2px solid #fff; }
+.section { padding:64px 6vw; }
+.section.alt { background:var(--alt); }
+.section h2 { text-align:center; margin:0 0 32px; font-size:28px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; max-width:960px; margin:0 auto; }
+.card { background:var(--bg); border:1px solid var(--line); border-radius:12px; padding:24px; }
+.card h3 { margin-top:0; }
+.price { font-size:26px; font-weight:700; color:var(--brand); margin-bottom:8px; }
+.card ul { padding-left:18px; margin:12px 0 20px; }
+.form { display:grid; gap:12px; max-width:480px; margin:0 auto; }
+.form input, .form select, .form textarea { padding:12px; border:1px solid var(--line); border-radius:8px; font:inherit; background:var(--bg); color:var(--ink); }
+.ok { color:#15803d; } .err { color:#b91c1c; }
+.footer { text-align:center; padding:24px; border-top:1px solid var(--line); }
