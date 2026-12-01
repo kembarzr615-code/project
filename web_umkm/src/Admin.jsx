@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import TemplatePreview from "./TemplatePreview";
 import "./Admin.css";
 
-const API = "http://localhost:5000/api";
+const API = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
 const STATUS = ["baru", "diproses", "selesai", "batal"];
 const TEMPLATE_KOSONG = { name: "", category: "", description: "", image_url: "" };
 
