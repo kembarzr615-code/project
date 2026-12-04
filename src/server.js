@@ -238,9 +238,13 @@ app.patch("/api/admin/orders/:id", requireAdmin, wrap(async (req, res) => {
   res.json({ message: "Pesanan diperbarui" });
 }));
 
-app.listen(process.env.PORT || 5000, () =>
-  console.log(`API jalan di http://localhost:${process.env.PORT || 5000}`)
-);
+// Di Vercel aplikasi ini berjalan sebagai serverless function (lihat api/index.js),
+// jadi hanya dengarkan port saat dijalankan lokal atau di server biasa.
+if (!process.env.VERCEL) {
+  app.listen(process.env.PORT || 5000, () =>
+    console.log(`API jalan di http://localhost:${process.env.PORT || 5000}`)
+  );
+}
 
 app.delete("/api/admin/orders/:id", requireAdmin, async (req, res) => {
   try {
@@ -326,3 +330,5 @@ app.delete("/api/admin/templates/:id", requireAdmin, async (req, res) => {
     res.status(500).json({ message: "Terjadi kesalahan server" });
   }
 });
+
+export default app;

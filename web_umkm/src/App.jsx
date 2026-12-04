@@ -2,11 +2,10 @@ import OrderForm from "./OrderForm";
 import TemplatePreview from "./TemplatePreview";
 import { LANGKAH, IlTentang, IlVisi, IlKonsultasi, IL_KEUNGGULAN } from "./ProsesIlustrasi";
 import { useEffect, useState } from "react";
-import { getHighlights, sendInquiry } from "./api";
+import { API, getHighlights, sendInquiry } from "./api";
 import "./App.css";
 
 const WA = "6283171770994"; // ganti dengan nomor WhatsApp Anda (format 62...)
-const API = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
 const DEFAULT_HIGHLIGHTS = [
   { id: 1, title: "Pengerjaan Tepat Waktu", description: "Website Anda siap beroperasi dalam hitungan hari, dengan jadwal yang jelas sejak awal." },
   { id: 2, title: "Optimal di Perangkat Seluler", description: "Tampilan responsif dan nyaman diakses dari ponsel, perangkat yang paling sering digunakan pelanggan Anda." },

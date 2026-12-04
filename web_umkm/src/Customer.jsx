@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
+import { API } from "./api";
 import "./Customer.css";
-
-const API = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
 const STATUS_LABEL = {
   baru: "Menunggu diproses",
   diproses: "Sedang dikerjakan",

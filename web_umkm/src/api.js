@@ -1,8 +1,11 @@
 // Salin ke G:\PELATIHAN\web_umkm\src\api.js
-const BASE = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+// Di lokal memakai API Express (port 5000); di produksi memakai domain yang sama (/api).
+export const API =
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.DEV ? "http://localhost:5000/api" : "/api");
 
 const req = async (path, opts = {}) => {
-  const r = await fetch(BASE + path, {
+  const r = await fetch(API + path, {
     headers: { "Content-Type": "application/json" },
     ...opts,
     body: opts.body ? JSON.stringify(opts.body) : undefined,

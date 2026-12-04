@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
+import { API } from "./api";
 import "./OrderForm.css";
-
-const API = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
 const kosong = { name: "", phone: "", email: "", business_name: "", notes: "" };
 
 export default function OrderForm() {

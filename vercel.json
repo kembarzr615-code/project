@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm --prefix web_umkm install && npm --prefix web_umkm run build",
+  "outputDirectory": "web_umkm/dist",
+  "rewrites": [{ "source": "/api/(.*)", "destination": "/api" }]
+}

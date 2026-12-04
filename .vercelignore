@@ -1,0 +1,4 @@
+.env
+.env.*
+web_umkm/node_modules
+web_umkm/dist
